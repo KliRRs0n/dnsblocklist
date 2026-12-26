@@ -58,6 +58,10 @@ Reine Textdatei mit einer Domain pro Zeile, ohne IP-Präfix und ohne Adblock-Syn
 
 Die Datei enthält **nur Domainnamen als reinen Text** und keinen ausführbaren Code. Manche Virenscanner oder Hoster schlagen trotzdem Alarm, weil bekannte Schadsoftware-Domains in der Liste stehen. Das ist ein Fehlalarm, denn sie stehen dort, damit sie **blockiert** werden.
 
+## Herkunft und Nutzung
+
+Die Domains stammen aus frei verfügbaren Quellen im Internet. Du darfst diese Liste gern kostenlos nutzen.
+
 ## Haftung
 
 Nutzung ohne Gewähr.
